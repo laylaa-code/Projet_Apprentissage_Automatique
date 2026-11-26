@@ -1,0 +1,33 @@
+Variables retenues :
+Curricular units 2nd sem (approved)
+Tuition fees up to date
+Course
+Curricular units 1st sem (evaluations)
+Curricular units 2nd sem (enrolled)
+Curricular units 1st sem (approved)
+GDP
+Age at enrollment
+
+Performances :
+                             f1       auc correct classe_difficile rappel_min
+Régression logistique  0.688455  0.872464     646         Enrolled   0.603774
+SVM (RBF)              0.714182  0.880277     664         Enrolled   0.672956
+
+Silhouettes :
+{2: 0.2417762189479835, 3: 0.2741779611246054, 4: 0.19281116989769173, 5: 0.2078535159197695, 6: 0.2235536401310851}
+
+Composition des groupes (%) :
+Target   Dropout  Enrolled  Graduate
+Cluster                             
+0           18.3      13.3      68.5
+1           76.3      13.6      10.2
+2           15.6      20.1      64.3
+
+Centres numériques :
+         Curricular units 2nd sem (approved)  Curricular units 1st sem (evaluations)  Curricular units 2nd sem (enrolled)  Curricular units 1st sem (approved)   GDP  Age at enrollment
+Cluster                                                                                                                                                                                
+0                                      10.66                                   17.21                                11.98                                12.21 -0.10              28.78
+1                                       0.76                                    5.99                                 4.73                                 1.10 -0.32              27.60
+2                                       5.40                                    8.50                                 6.37                                 5.54  0.14              21.09
+
+Dans le groupe 1, Curricular units 2nd sem (approved) : 0.76 (ensemble : 4.44); Curricular units 1st sem (evaluations) : 5.99 (ensemble : 8.30).

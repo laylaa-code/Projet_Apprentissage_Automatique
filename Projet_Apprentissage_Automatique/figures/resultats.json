@@ -1,0 +1,57 @@
+{
+  "selection": [
+    "Curricular units 2nd sem (approved)",
+    "Tuition fees up to date",
+    "Course",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 1st sem (approved)",
+    "GDP",
+    "Age at enrollment"
+  ],
+  "modeles": {
+    "Régression logistique": {
+      "f1": 0.6884546435447033,
+      "auc": 0.8724641890343569,
+      "correct": 646,
+      "classe_difficile": "Enrolled",
+      "rappel_min": 0.6037735849056604
+    },
+    "SVM (RBF)": {
+      "f1": 0.7141821189048728,
+      "auc": 0.8802768995662942,
+      "correct": 664,
+      "classe_difficile": "Enrolled",
+      "rappel_min": 0.6729559748427673
+    }
+  },
+  "meilleur": "SVM (RBF)",
+  "k": 3,
+  "silhouette": 0.2741779611246054,
+  "risque": 1,
+  "part_risque": 76.25838926174497,
+  "groupes": [
+    {
+      "groupe": 0,
+      "effectif": 241,
+      "Dropout": 18.25726141078838,
+      "Enrolled": 13.278008298755188,
+      "Graduate": 68.46473029045643
+    },
+    {
+      "groupe": 1,
+      "effectif": 1192,
+      "Dropout": 76.25838926174497,
+      "Enrolled": 13.590604026845638,
+      "Graduate": 10.151006711409396
+    },
+    {
+      "groupe": 2,
+      "effectif": 2991,
+      "Dropout": 15.646940822467403,
+      "Enrolled": 20.060180541624874,
+      "Graduate": 64.29287863590773
+    }
+  ],
+  "profil": "Dans le groupe 1, Curricular units 2nd sem (approved) : 0.76 (ensemble : 4.44); Curricular units 1st sem (evaluations) : 5.99 (ensemble : 8.30)."
+}
